@@ -31,25 +31,12 @@ YMH219-FaceRecognition-New/
 │   └── haarcascade_frontalface_default.xml
 ├── Services/
 │   └── FaceDetectionService.cs
-├── Screenshots/
-│   ├── face-detection-before.png
-│   └── face-detection-result.png
 ├── Form1.cs
 ├── Form1.Designer.cs
 ├── Program.cs
 ├── .gitignore
 └── YMH219-FaceRecognition-New.csproj
 ```
-
-## Ekran Görüntüleri
-
-### Görsel Seçimi
-
-![Görsel seçimi](Screenshots/face-detection-before.png)
-
-### Yüz Algılama Sonucu
-
-![Yüz algılama sonucu](Screenshots/face-detection-result.png)
 
 ## Gereksinimler
 
